@@ -1,0 +1,8 @@
+# Arquivos temporarios do Office / sistema
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Proposta interna (nao faz parte do site publicado)
+Proposta-Site-Instituto-Vanessa-Sena.docx
